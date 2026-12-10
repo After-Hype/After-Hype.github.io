@@ -171,14 +171,14 @@ h1 span {
   background: var(--gold);
   color: #111;
 }
+.btn.secondary {
+  color: var(--gold2);
+}
 .btn:hover {
   transform: translateY(-2px);
   background: var(--gold2);
   border-color: var(--gold2);
   color: #111;
-}
-.btn.secondary {
-  color: var(--gold2);
 }
 .section {
   padding: 100px 0;
@@ -514,6 +514,7 @@ h1 span {
   align-items: center;
   gap: 8px;
   margin-top: 15px;
+  margin-right: 5px;
   color: #aaa9ad;
   font-size: 0.8rem;
   transition: color 0.2s;
@@ -576,6 +577,7 @@ h1 span {
     top: 72px;
     left: 0;
     right: 0;
+    z-index: 30;
     background: #0b0c10;
     border-bottom: 1px solid var(--line);
     padding: 20px 24px;
@@ -656,4 +658,157 @@ h1 span {
   height: 100%;
   object-fit: cover;
   border-radius: 28px;
+}
+/* 3D Auto-Scrolling App Showcase */
+.apps-stage {
+  position: relative;
+  perspective: 1400px;
+  padding: 20px 0 10px;
+  overflow: hidden;
+  touch-action: pan-y;
+}
+
+.apps-track {
+  position: relative;
+  height: 430px;
+  transform-style: preserve-3d;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.app-slide {
+  position: absolute;
+  width: min(370px, 86vw);
+  min-height: 390px;
+  padding: 32px 28px;
+  border-radius: 10px;
+  background: linear-gradient(145deg, var(--panel2), var(--panel));
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  box-shadow: 0 24px 60px rgba(0, 0, 0, 0.55);
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  text-align: center;
+  cursor: pointer;
+  user-select: none;
+  transition:
+    transform 0.75s cubic-bezier(0.22, 1, 0.36, 1),
+    opacity 0.75s ease,
+    filter 0.75s ease,
+    border-color 0.4s ease;
+}
+
+.app-slide .app-icon {
+  width: 112px;
+  height: 112px;
+  margin: 0 auto 20px;
+  border-radius: 24px;
+}
+
+.app-slide .app-icon img {
+  border-radius: 24px;
+}
+
+.app-slide h3 {
+  font-size: 1.55rem;
+  margin: 0 0 10px;
+}
+
+.app-slide p {
+  color: var(--muted);
+  font-size: 0.94rem;
+  margin: 0 auto;
+}
+
+.app-slide-symbol {
+  width: 112px;
+  height: 112px;
+  margin: 0 auto 20px;
+  border-radius: 24px;
+  border: 1px solid var(--line);
+  display: grid;
+  place-items: center;
+  color: var(--gold2);
+  font-family: Georgia, serif;
+  font-size: 2.4rem;
+  background: rgba(255, 255, 255, 0.02);
+}
+
+/* Front active card */
+.app-slide.is-front {
+  border-color: var(--line);
+  box-shadow:
+    0 28px 70px rgba(0, 0, 0, 0.75),
+    0 0 36px rgba(201, 169, 110, 0.12);
+  cursor: default;
+}
+
+/* Back cards get dimmed and slightly blurred */
+.app-slide.is-back {
+  filter: brightness(0.62) blur(1px);
+}
+
+.app-slide.is-hidden {
+  opacity: 0;
+  pointer-events: none;
+}
+
+/* Controls */
+.apps-controls {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 16px;
+  margin-top: 26px;
+}
+
+.apps-nav-btn {
+  width: 38px;
+  height: 38px;
+  border-radius: 50%;
+  border: 1px solid var(--line);
+  background: var(--panel);
+  color: var(--gold2);
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.apps-nav-btn:hover {
+  background: var(--gold2);
+  color: #111;
+}
+
+.apps-dots {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.apps-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 999px;
+  border: none;
+  padding: 0;
+  background: rgba(255, 255, 255, 0.22);
+  cursor: pointer;
+  transition:
+    width 0.3s ease,
+    background 0.3s ease;
+}
+
+.apps-dot.active {
+  width: 24px;
+  background: var(--gold2);
+}
+
+@media (max-width: 620px) {
+  .apps-track {
+    height: 410px;
+  }
+  .app-slide {
+    padding: 26px 20px;
+    min-height: 370px;
+  }
 }

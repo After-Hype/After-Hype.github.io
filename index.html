@@ -34,30 +34,7 @@
     <link rel="apple-touch-icon" href="/assets/ah-logo.png" />
   </head>
   <body>
-    <header class="site-header">
-      <div class="container header-inner">
-        <a class="brand" href="/index.html"
-          ><img
-            src="/assets/ah-logo.png"
-            alt="AfterHype monogram"
-            onerror="this.style.display = 'none'"
-          /><span>AfterHype</span></a
-        >
-        <button
-          class="menu-toggle"
-          aria-label="Toggle navigation"
-          aria-expanded="false"
-        >
-          MENU
-        </button>
-        <nav class="nav" aria-label="Main navigation">
-          <a href="/index.html">HOME</a>
-          <a href="/apps/apps-index.html">APPS</a>
-          <a href="/about.html">ABOUT ME</a
-          ><a href="/index.html#contact">CONTACT US</a>
-        </nav>
-      </div>
-    </header>
+    <div id="header-placeholder"></div>
     <main>
       <section class="hero">
         <div class="container">
@@ -86,85 +63,108 @@
               official Google Play download pages.
             </p>
           </div>
-          <div class="grid">
-            <article class="card">
-              <div class="app-icon">
-                <img
-                  src="/assets/Attendance/attendance-tracker-logo.png"
-                  alt="Attendance Tracker app logo"
-                />
-              </div>
-              <br />
-              <h3>Attendance Tracker</h3>
-              <p>
-                Keep track of attendance, review your calendar and understand
-                how many classes you need to attend to reach your target.
-              </p>
-              <a class="text-link" href="/apps/attendance-tracker/"
-                >Discover the app →</a
+
+          <div class="apps-stage" id="appsCarousel">
+            <div class="apps-track">
+              <article class="app-slide">
+                <div class="app-icon">
+                  <img
+                    src="/assets/Attendance/attendance-tracker-logo.png"
+                    alt="Attendance Tracker app logo"
+                  />
+                </div>
+                <h3>Attendance Tracker</h3>
+                <p>
+                  Keep track of attendance, review your calendar and understand
+                  how many classes you need to attend to reach your target.
+                </p>
+                <a class="text-link" href="/apps/attendance-tracker/"
+                  >Discover the app →</a
+                >
+              </article>
+
+              <article class="app-slide">
+                <div class="app-icon">
+                  <img
+                    src="/assets/Khalafquran/icon.png"
+                    alt="Khalaf Quran app logo"
+                  />
+                </div>
+                <h3>Khalaf Quran</h3>
+                <p>
+                  Read and listen to the Qur'an in Khalaf 'an Hamzah, entirely
+                  offline.
+                </p>
+                <a class="text-link" href="/apps/Khalafquran/"
+                  >Discover the app →</a
+                >
+              </article>
+
+              <article class="app-slide">
+                <div class="app-icon">
+                  <img
+                    src="/assets/ClearDoc/ClearDoc.png"
+                    alt="ClearDoc app logo"
+                  />
+                </div>
+                <h3>ClearDoc</h3>
+                <p>
+                  All-in-one PDF reader, scanner, converter & editor. Read, sign
+                  & manage files.
+                </p>
+                <a class="text-link" href="/apps/ClearDoc/"
+                  >Discover the app →</a
+                >
+              </article>
+
+              <!-- You can uncomment or add any number of .app-slide cards here anytime -->
+              <!--
+        <article class="app-slide">
+          <div class="app-icon">
+            <img src="/assets/BlockCrush/Logo.jpg" alt="BlockCrush app logo" />
+          </div>
+          <h3>Block Crush</h3>
+          <p>
+            Place blocks, clear lines, and trigger massive combos in this addictive puzzle!
+          </p>
+          <a class="text-link" href="/apps/Block-Crush/">Discover the app →</a>
+        </article>
+        -->
+
+              <article class="app-slide">
+                <div class="app-slide-symbol">+</div>
+                <h3>More coming soon</h3>
+                <p>
+                  We are always exploring useful ideas and building tools that
+                  solve real, everyday problems.
+                </p>
+                <span class="text-link">Stay tuned</span>
+              </article>
+            </div>
+
+            <div class="apps-controls">
+              <button
+                type="button"
+                class="apps-nav-btn"
+                data-dir="prev"
+                aria-label="Previous app"
               >
-            </article>
-            <article class="card">
-              <div class="app-icon">
-                <img
-                  src="/assets/Khalafquran/icon.png"
-                  alt="Khalaf Quran app logo"
-                />
-              </div>
-              <br />
-              <h3>Khalaf Quran</h3>
-              <p>
-                Read and listen to the Qur'an in Khalaf 'an Hamzah, entirely
-                offline.
-              </p>
-              <a class="text-link" href="/apps/Khalafquran/"
-                >Discover the app →</a
+                ←
+              </button>
+              <div class="apps-dots" aria-label="Choose app slide"></div>
+              <button
+                type="button"
+                class="apps-nav-btn"
+                data-dir="next"
+                aria-label="Next app"
               >
-            </article>
-            <!-- <article class="card">
-              <div class="app-icon">
-                <img
-                  src="/assets/BlockCrush/Logo.jpg"
-                  alt="BlockCrush app logo"
-                />
-              </div>
-              <br />
-              <h3>Block Crush</h3>
-              <p>
-                Place blocks, clear lines, and trigger massive combos in this
-                addictive puzzle!
-              </p>
-              <a class="text-link" href="/apps/Block-Crush/"
-                >Discover the app →</a
-              >
-            </article> -->
-            <article class="card">
-              <div class="app-icon">
-                <img
-                  src="/assets/ClearDoc/ClearDoc.png"
-                  alt="ClearDoc app logo"
-                />
-              </div>
-              <br />
-              <h3>ClearDoc</h3>
-              <p>
-                All-in-one PDF reader, scanner, converter & editor. Read, sign &
-                manage files.
-              </p>
-              <a class="text-link" href="/apps/ClearDoc/">Discover the app →</a>
-            </article>
-            <article class="card">
-              <div class="symbol">+</div>
-              <h3>More coming soon</h3>
-              <p>
-                We are always exploring useful ideas and building tools that
-                solve real, everyday problems.
-              </p>
-              <span class="text-link">Stay tuned</span>
-            </article>
+                →
+              </button>
+            </div>
           </div>
         </div>
       </section>
+
       <section class="section" id="about">
         <div class="container split">
           <div>
@@ -305,67 +305,7 @@
         });
     </script>
 
-    <footer class="site-footer">
-      <div class="container">
-        <div class="footer-main">
-          <div class="footer-brand-block">
-            <a
-              class="footer-brand-lockup"
-              href="/index.html"
-              aria-label="AfterHype home"
-            >
-              <img src="/assets/ah-logo.png" alt="AfterHype logo" />
-              <span>AfterHype</span>
-            </a>
-            <p class="footer-tagline">
-              Thoughtful digital experiences, built with purpose.
-            </p>
-            <p class="footer-developer">
-              Independent developer <span>·</span> Mohammed Amer Hussain
-            </p>
-          </div>
-          <div class="footer-links-group">
-            <div class="footer-col">
-              <h4>Explore</h4>
-              <a href="/index.html">Home</a
-              ><a href="/apps/apps-index.html">Our apps</a
-              ><a href="/about.html">About me</a>
-            </div>
-            <div class="footer-col">
-              <h4>Information</h4>
-              <a href="/index.html#contact">Contact us</a>
-              <a href="/legal/privacy.html">Privacy policy</a>
-              <a href="/legal/terms.html">Terms &amp; conditions</a>
-            </div>
-          </div>
-          <div class="footer-connect">
-            <span class="footer-kicker">LET'S CONNECT</span>
-            <h3>Have something in mind?</h3>
-            <p>Questions, feedback or ideas are always welcome.</p>
-            <a class="footer-email" href="mailto:info.afterhype@gmail.com"
-              >info.afterhype@gmail.com <span aria-hidden="true">↗</span></a
-            >
-            <a
-              class="footer-social"
-              href="https://www.linkedin.com/in/amerhussain001/"
-              target="_blank"
-              rel="noopener noreferrer"
-              >Connect on LinkedIn <span aria-hidden="true">↗</span></a
-            >
-          </div>
-        </div>
-        <div class="footer-bottom">
-          <span
-            >© <span class="current-year"></span> AfterHype. All rights
-            reserved.</span
-          ><span>Made with intention.</span>
-        </div>
-      </div>
-    </footer>
-    <script>
-      document
-        .querySelectorAll(".current-year")
-        .forEach((el) => (el.textContent = new Date().getFullYear()));
-    </script>
+    <div id="footer-placeholder"></div>
+    <script src="webassets/script.js"></script>
   </body>
 </html>
