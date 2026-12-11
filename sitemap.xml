@@ -1,19 +1,24 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <!-- Main Page -->
   <url>
-    <loc>https://after-hype.github.io/</loc>
+    <loc>https://after-hype.github.io</loc>
   </url>
   <url>
     <loc>https://after-hype.github.io/index.html</loc>
   </url>
   <url>
+    <loc>https://after-hype.github.io/apps/apps-index.html</loc>
+  </url>
+  <url>
     <loc>https://after-hype.github.io/about.html</loc>
   </url>
   <url>
-    <loc>https://after-hype.github.io/apps/attendance-tracker/</loc>
+    <loc>https://after-hype.github.io/contact.html</loc>
   </url>
+  <!-- Attendance Tracker -->
   <url>
-    <loc>https://after-hype.github.io/apps/apps-index.html</loc>
+    <loc>https://after-hype.github.io/apps/attendance-tracker</loc>
   </url>
   <url>
     <loc>https://after-hype.github.io/apps/attendance-tracker/index.html</loc>
@@ -24,13 +29,50 @@
   <url>
     <loc>https://after-hype.github.io/apps/attendance-tracker/terms.html</loc>
   </url>
+  <!-- ClearDoc -->
+  <url>
+    <loc>https://after-hype.github.io/apps/ClearDoc</loc>
+  </url>
+  <url>
+    <loc>https://after-hype.github.io/apps/ClearDoc/index.html</loc>
+  </url>
+  <url>
+    <loc>https://after-hype.github.io/apps/ClearDoc/privacy.html</loc>
+  </url>
+  <url>
+    <loc>https://after-hype.github.io/apps/ClearDoc/terms.html</loc>
+  </url>
+  <!-- Block Crush -->
+  <url>
+    <loc>https://after-hype.github.io/apps/Block-Crush</loc>
+  </url>
+  <url>
+    <loc>https://after-hype.github.io/apps/Block-Crush/index.html</loc>
+  </url>
+  <url>
+    <loc>https://after-hype.github.io/apps/Block-Crush/privacy.html</loc>
+  </url>
+  <url>
+    <loc>https://after-hype.github.io/apps/Block-Crush/terms.html</loc>
+  </url>
+  <!-- Khalaf Quran -->
+  <url>
+    <loc>https://after-hype.github.io/apps/Khalafquran</loc>
+  </url>
+  <url>
+    <loc>https://after-hype.github.io/apps/Khalafquran/index.html</loc>
+  </url>
+  <url>
+    <loc>https://after-hype.github.io/apps/Khalafquran/privacy.html</loc>
+  </url>
+  <url>
+    <loc>https://after-hype.github.io/apps/Khalafquran/terms.html</loc>
+  </url>
+  <!-- Legal -->
   <url>
     <loc>https://after-hype.github.io/legal/privacy.html</loc>
   </url>
   <url>
     <loc>https://after-hype.github.io/legal/terms.html</loc>
-  </url>
-  <url>
-    <loc>https://after-hype.github.io/contact.html</loc>
   </url>
 </urlset>
