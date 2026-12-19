@@ -182,7 +182,7 @@ if (menuToggle && nav) {
 
   carousel.addEventListener("mouseenter", stopAutoScroll);
   carousel.addEventListener("mouseleave", startAutoScroll);
-    // Mobile touch swipe support
+  // Mobile touch swipe support
   let touchStartX = 0;
   let touchStartY = 0;
 
@@ -219,8 +219,78 @@ if (menuToggle && nav) {
     { passive: true },
   );
 
-
   render();
   startAutoScroll();
 })();
 // index app card end here
+
+// Inject central JSON-LD schema on pages without an existing schema block
+(function () {
+  if (document.querySelector('script[type="application/ld+json"]')) return;
+
+  const schemaData = {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "WebSite",
+        "@id": "https://after-hype.github.io/#website",
+        name: "AfterHype",
+        alternateName: ["AFTERHYPE", "After Hype", "afterhype"],
+        url: "https://after-hype.github.io",
+      },
+      {
+        "@type": "Organization",
+        "@id": "https://after-hype.github.io/#organization",
+        name: "AfterHype",
+        alternateName: ["AFTERHYPE", "After Hype", "afterhype"],
+        url: "https://after-hype.github.io",
+        logo: {
+          "@type": "ImageObject",
+          url: "https://after-hype.github.io/assets/ah-logo.png",
+        },
+        description:
+          "AfterHype is a digital studio founded by Mohammed Amer Hussain, specializing in the design and development of mobile applications, interactive games, and modern web software.",
+        foundingDate: "2026",
+        foundingLocation: {
+          "@type": "Place",
+          address: {
+            "@type": "PostalAddress",
+            addressLocality: "Hanamakonda",
+            addressRegion: "Telangana",
+            addressCountry: "IN",
+          },
+        },
+        founder: {
+          "@id": "https://after-hype.github.io/#founder",
+        },
+        email: "info.afterhype@gmail.com",
+        sameAs: ["https://linkedin.com", "https://github.com"],
+      },
+      {
+        "@type": "Person",
+        "@id": "https://after-hype.github.io/#founder",
+        name: "Mohammed Amer Hussain",
+        alternateName: [
+          "Mohammed Amer H.",
+          "Amer Hussain",
+          "Amer-Hussain",
+          "Amer",
+          "MAHussain",
+        ],
+        jobTitle: "Founder",
+        worksFor: {
+          "@id": "https://after-hype.github.io/#organization",
+        },
+        url: "https://after-hype.github.io/about.html",
+        image: "https://after-hype.github.io/assets/photo.png",
+        sameAs: ["https://linkedin.com", "https://github.com"],
+      },
+    ],
+  };
+
+  const script = document.createElement("script");
+  script.type = "application/ld+json";
+  script.textContent = JSON.stringify(schemaData);
+  document.head.appendChild(script);
+})();
+// json-id ends here
