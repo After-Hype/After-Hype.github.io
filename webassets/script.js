@@ -31,13 +31,18 @@ loadHTML("header-placeholder", "/webassets/header.html", () => {
     }
   });
 });
-loadHTML("footer-placeholder", "/webassets/footer.html",
 //year start
-() => {
+loadHTML("footer-placeholder", "/webassets/footer.html", () => {
+  const startYear = 2026;
+  const currentYear = new Date().getFullYear();
+  const yearText =
+    currentYear > startYear ? `${startYear}–${currentYear}` : `${startYear}`;
+
   document
-    .querySelectorAll(".current-year")
-    .forEach((el) => (el.textContent = new Date().getFullYear()));
+    .querySelectorAll(".copyright-year")
+    .forEach((el) => (el.textContent = yearText));
 });
+
 //footer year end
 // end here of loading header and footer
 
